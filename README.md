@@ -2,7 +2,7 @@
 
 > ✅ **Completed.** Design finalized.
 
-A custom breakout board for the **InvenSense/TDK MPU6050** 6 axis motion sensor, developed for the **UNSW MTRN3100** course with improved mounting hole clearance to prevent assembly damage.
+A custom breakout board for the **InvenSense/TDK MPU6050** 6 axis motion sensor, with improved mounting hole clearance to prevent assembly damage. This board was designed as a course improvement task assigned by the lab technical officer for **UNSW MTRN3100**, completed after I had taken the course.
 
 ---
 
@@ -10,7 +10,7 @@ A custom breakout board for the **InvenSense/TDK MPU6050** 6 axis motion sensor,
 
 The MPU6050 is a popular **6 axis inertial measurement unit (IMU)** combining a 3 axis gyroscope and a 3 axis accelerometer in a single package, communicating over I²C. It is widely used in robotics, drones, motion tracking, and orientation sensing projects.
 
-This board was designed as an improved replacement for the MPU6050 breakout used in the **UNSW MTRN3100 (Mechatronics)** course, keeping the proven sensor feature set while fixing a recurring mechanical problem.
+This board was designed as an improved replacement for the MPU6050 breakout used in the **UNSW MTRN3100 (Mechatronics)** course, keeping the proven sensor feature set while fixing a recurring mechanical problem. It was produced as part of a course improvement effort requested by the lab technical officer, carried out after I had completed the course myself.
 
 ## Design Improvement
 
@@ -57,5 +57,5 @@ This redesign moves the **two top mounting holes, in the top left and top right 
 
 ## About
 
-Designed by **Sina Hafezi Masoomi** as part of my engineering portfolio, for the UNSW MTRN3100 course.
+Designed by **Sina Hafezi Masoomi** as part of my engineering portfolio. Created as a course improvement task assigned by the lab technical officer for UNSW MTRN3100, after I had completed the course.
 Feedback and suggestions are welcome!
